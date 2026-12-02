@@ -643,7 +643,7 @@ const MM = {
   acc: null, chain: null, verified: LS.getItem('tn_verified') || '', eth: null, usdt: null,
   has() {
     if (eth()) return true;
-    if (isMobile() && /^https:/.test(location.protocol)) { location.href = 'https://metamask.app.link/dapp/' + location.host + location.pathname; return false; }
+    if (isMobile() && /^https:/.test(location.protocol)) { location.href = 'https://link.metamask.io/dapp/' + location.host + location.pathname; return false; }
     toast(location.protocol === 'file:' ? t('mm_need_http') : t('mm_none')); return false;
   },
   async connect() {
